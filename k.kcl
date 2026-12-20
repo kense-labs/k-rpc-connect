@@ -1,6 +1,6 @@
 package {
     name = "rpc_connect"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0465 K 多协议过程调用 (网络服务 / 服务通信)"

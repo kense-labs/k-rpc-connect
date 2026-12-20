@@ -21,5 +21,13 @@ fn main() {
     // 03: isolated replay
     let r3 = rpc_connect::dispatch_call("/a.B/C", "application/grpc-web", 60000, false);
     assert(r3.ok && r3.protocol == 4 && r3.framed);
+    // diagnostic coverage
+    assert(rpc_connect::connect_diagnostic(0) == "ok");
+    assert(rpc_connect::connect_diagnostic(1) == "invalid_procedure_path");
+    assert(rpc_connect::connect_diagnostic(2) == "unsupported_content_type");
+    assert(rpc_connect::connect_diagnostic(3) == "invalid_timeout_ms");
+    assert(rpc_connect::connect_diagnostic(4) == "call_cancelled_before_dispatch");
+    assert(rpc_connect::connect_diagnostic(99) == "unknown_connect_error");
+    assert(rpc_connect::connect_diagnostic(-1) == "unknown_connect_error");
     print("E2E OK");
 }
