@@ -1,0 +1,8 @@
+{
+  "scope": "Connect/gRPC/gRPC-Web 多协议过程调用分发：校验 /pkg.Service/Method 路径、Content-Type 协商、超时预算与已取消调用拦截。",
+  "domain": "三种协议 Content-Type、合法与非法过程路径、超时边界与取消标记组合。",
+  "mutant": [
+    "timeout_ms <= 0 || timeout_ms > 60000",
+    "timeout_ms < 0 || timeout_ms > 60000"
+  ]
+}
