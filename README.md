@@ -1,6 +1,6 @@
 # k-rpc-connect
 
-K0465 · 多协议过程调用 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0465 · 多协议过程调用 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Connect/gRPC/gRPC-Web 多协议过程调用分发：校验 /pkg.Service/Method 路径、Content-Type 协商、超时预算与已取消调用拦截。
 
@@ -11,7 +11,7 @@ Connect/gRPC/gRPC-Web 多协议过程调用分发：校验 /pkg.Service/Method �
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import rpc_connect;`：
 
 ```sh
-k add kense-labs/k-rpc-connect --version "^0.1.0"
+k add kense-labs/k-rpc-connect --version "^0.1.1"
 k lock
 k audit
 ```

@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `a0ec9feb156a7c33237d94d7afc0aec6f00cdfcf`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `99f711279d3d9b4ff84a63039931101d7b0c0193`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为Connect/gRPC/gRPC-Web 多协议过程调用分发：校验 /pkg.Service/Method 路径、Content-Type 协商、超时预算与已取消调用拦截。
 - [独立判据及枚举](model.k) 生成 48 个观察值，期望为真的有 4 个，为假的有 44 个。
 - 输入边界为三种协议 Content-Type、合法与非法过程路径、超时边界与取消标记组合。
