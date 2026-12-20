@@ -1,6 +1,6 @@
 namespace rpc_connect;
 import std;
-import .internal.core;
+import .internal.rpc_connect_core;
 
 struct DispatchResult {
     ok:                   bool = false,
@@ -28,10 +28,10 @@ fn dispatch_call(
     if cancelled {
         return DispatchResult { ok: false, rc: 4, .. };
     }
-    if !core::valid_proc_path(path) {
+    if !rpc_connect_core::valid_proc_path(path) {
         return DispatchResult { ok: false, rc: 1, .. };
     }
-    let proto = core::detect_protocol(content_type);
+    let proto = rpc_connect_core::detect_protocol(content_type);
     if proto == 0 {
         return DispatchResult { ok: false, rc: 2, .. };
     }

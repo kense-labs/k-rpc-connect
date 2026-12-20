@@ -1,4 +1,4 @@
-namespace core;
+namespace rpc_connect_core;
 import std;
 
 // Protocol ID: 1=connect+json, 2=connect+proto, 3=grpc, 4=grpc-web, 0=unsupported
