@@ -10,7 +10,7 @@ struct DispatchResult {
     effective_timeout_ms: i64  = 0,
 }
 
-fn connect_diagnostic(rc: i64) -> const u8[:] {
+inline fn connect_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_procedure_path"; }
     if rc == 2 { return "unsupported_content_type"; }
@@ -19,7 +19,7 @@ fn connect_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_connect_error";
 }
 
-fn dispatch_call(
+inline fn dispatch_call(
     path:         const u8[:],
     content_type: const u8[:],
     timeout_ms:   i64,

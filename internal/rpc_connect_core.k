@@ -2,7 +2,7 @@ namespace rpc_connect_core;
 import std;
 
 // Protocol ID: 1=connect+json, 2=connect+proto, 3=grpc, 4=grpc-web, 0=unsupported
-fn detect_protocol(ctype: const u8[:]) -> i64 {
+inline fn detect_protocol(ctype: const u8[:]) -> i64 {
     if ctype == "application/json" || ctype == "application/connect+json" { return 1; }
     if ctype == "application/proto" || ctype == "application/connect+proto" { return 2; }
     if ctype == "application/grpc" { return 3; }
@@ -11,7 +11,7 @@ fn detect_protocol(ctype: const u8[:]) -> i64 {
 }
 
 // Validate "/pkg.Service/Method"
-fn valid_proc_path(path: const u8[:]) -> bool {
+inline fn valid_proc_path(path: const u8[:]) -> bool {
     if path.len < 5 || path[0] != 47 { return false; }
     var second_slash: i64 = -1;
     var has_dot = false;
